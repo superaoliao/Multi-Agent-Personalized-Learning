@@ -2,7 +2,7 @@
 
 > Personalized Learning Multi-Agent System —— 基于 MiMo-v2.5 API 的智能学习分析与规划平台
 
-## 代码审查与修复
+## AI代码审查
 
 1. **生产 API 转发。** 原部署配置将 API 请求转发到固定的线上后端。Vercel 部署需要在项目环境中配置受你控制的 Spring Boot 后端地址 `BACKEND_API_ORIGIN`。配置须为 HTTPS 源地址，例如 `https://backend.example.com`。缺少配置或格式不正确时，部署会报错。浏览器继续从同源访问 `/api`。
 2. **日志隐私。** 聊天与文件解析曾记录消息文本、图片编码片段或上传文件名。相关日志现在只记录大小、格式、状态或错误类型。成果评价失败会返回通用提示。
